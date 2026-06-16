@@ -71,8 +71,9 @@ The model reflects one region and a snapshot in time, not a live market. The thi
 
 ```
 housing-price-prediction/
-├── BiProjectCode_FINAL.R    # Cleaning, encoding, modeling, evaluation
-├── data/                    # Not included (Kaggle dataset, freely available)
+├── BiProjectCode FINAL.R          # Cleaning, encoding, modeling, evaluation
+├── Housing Price Prediction.pdf   # Full writeup
+├── HousingPrices.csv              # Dataset (public Kaggle competition set)
 └── README.md
 ```
 
