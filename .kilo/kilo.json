@@ -1,0 +1,10 @@
+{
+  "permission": {
+    "read": {
+      "/home/user/housing-price-prediction/.kilo/gsd-core/*": "allow"
+    },
+    "external_directory": {
+      "/home/user/housing-price-prediction/.kilo/gsd-core/*": "allow"
+    }
+  }
+}

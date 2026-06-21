@@ -1,0 +1,10 @@
+{
+  "permission": {
+    "read": {
+      "/home/user/housing-price-prediction/.opencode/gsd-core/*": "allow"
+    },
+    "external_directory": {
+      "/home/user/housing-price-prediction/.opencode/gsd-core/*": "allow"
+    }
+  }
+}
